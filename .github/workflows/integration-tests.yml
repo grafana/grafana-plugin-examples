@@ -325,7 +325,7 @@ jobs:
       id-token: write
     steps:
       - id: get-secrets
-        uses: grafana/shared-workflows/actions/get-vault-secrets@7f79cfb9ffb287b9b311a6f36d9deb45bfd088fc # get-vault-secrets/v2.2 # zizmor: ignore[unpinned-uses] provided by grafana
+        uses: grafana/shared-workflows/actions/get-vault-secrets@9db747257befb42b5a69e806d2eb3f722110e0e0 # get-vault-secrets/v2.2 # zizmor: ignore[unpinned-uses] provided by grafana
         with:
           # Secrets placed in the ci/repo/grafana/grafana-plugin-examples path in Vault
           repo_secrets: |
